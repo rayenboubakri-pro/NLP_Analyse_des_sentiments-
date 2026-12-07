@@ -1,0 +1,12 @@
+pandas
+numpy
+nltk
+scikit-learn
+matplotlib
+networkx
+transformers
+torch
+sentence-transformers
+langchain
+langchain-community
+faiss-cpu
